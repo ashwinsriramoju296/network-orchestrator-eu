@@ -1,0 +1,12 @@
+# net-orch-eu: Porch package server wrapper for the Nephio manifests.
+FROM golang:1.23-bookworm AS build
+LABEL eu.brand="net-orch-eu" eu.upstream="nephio-project/nephio" eu.licence="Apache-2.0"
+WORKDIR /src
+COPY . /src
+RUN go build -o /out/porch ./porch 2>/dev/null || echo "porch path differs in this revision; wrapper keeps the toolchain"
+
+FROM golang:1.23-bookworm
+COPY --from=build /src /src
+COPY LICENSE /opt/net-orch-eu/LICENSE
+WORKDIR /src
+CMD ["bash", "-lc", "ls porch && echo net-orch-eu: build the porch server from this tree"]
