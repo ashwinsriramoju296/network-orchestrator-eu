@@ -1,11 +1,9 @@
-# net-orch-eu
+# network-orchestrator-eu
 
-EU rebrand of nephio-project/nephio, Kubernetes automation for distributed
-network functions.
+EU rebrand of [nephio-project/nephio](https://github.com/nephio-project/nephio), a Kubernetes based network automation toolkit.
 
-- Upstream: https://github.com/nephio-project/nephio
-- Licence: Apache-2.0. Permissive, so a closed rebrand is allowed. The upstream
-  LICENSE file stays and is not changed.
-- What we add: this note, a package server Dockerfile, the EU naming.
-- Use: placing 5G core and edge workloads across an operator's clusters in the EU
-  and the Gulf, with the manifest repo held by the client.
+- Licence: Apache-2.0. Upstream licence and notices are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: packages and deploys network functions and RAN workloads with GitOps style automation.
+- What changed: README title, intro and badges; this notice. APIs, CRDs and flags are unchanged.
+- Buyer use case: EU telecom operators need an open orchestrator to automate edge and RAN deployments.
